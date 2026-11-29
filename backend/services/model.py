@@ -56,7 +56,10 @@ class _Result:
         img = self._image.copy()
         draw = ImageDraw.Draw(img)
         width = max(2, round(min(img.size) / 300))
-        font = ImageFont.load_default(size=max(12, round(min(img.size) / 40)))
+        try:
+            font = ImageFont.load_default(size=max(12, round(min(img.size) / 40)))
+        except (TypeError, ImportError, OSError):
+            font = ImageFont.load_default()
         for b in self.boxes:
             x1, y1, x2, y2 = b.xyxy[0].tolist()
             k = int(b.cls[0])

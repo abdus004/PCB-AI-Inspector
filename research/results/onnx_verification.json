@@ -1,0 +1,48 @@
+{
+  "pt_sha256": "c8338721a4bfd4b9fe2e8e97ef108704f007d6080d2bf81bf96323cc0274f517",
+  "onnx_sha256": "f9a9f520b9b9e70793a4fe8c623d3bc9e272cbfe898cd2744c8263e559c0318d",
+  "onnx_size_bytes": 11011393,
+  "onnx_input": {
+    "name": "images",
+    "shape": [
+      "batch",
+      3,
+      "height",
+      "width"
+    ],
+    "type": "tensor(float)"
+  },
+  "onnx_output": {
+    "name": "output0",
+    "shape": [
+      "batch",
+      10,
+      "anchors"
+    ],
+    "type": "tensor(float)"
+  },
+  "class_names": {
+    "0": "mouse_bite",
+    "1": "spur",
+    "2": "missing_hole",
+    "3": "short",
+    "4": "open_circuit",
+    "5": "spurious_copper"
+  },
+  "sample_count": 60,
+  "pt_detections": 145,
+  "onnx_detections": 145,
+  "matched_detections": 145,
+  "images_with_any_diff": 0,
+  "max_abs_conf_diff": 2e-06,
+  "min_matched_iou": 0.999994,
+  "rect_600x400_check": {
+    "pt_boxes": 0,
+    "onnx_boxes": 0,
+    "matched": 0
+  },
+  "timing_cpu": {
+    "pt_ms_per_image": 96.68,
+    "onnx_ms_per_image": 200.77
+  }
+}

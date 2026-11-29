@@ -1,0 +1,324 @@
+{
+  "val_short_error_analysis": {
+    "tp_conf_stats": {
+      "count": 555,
+      "mean": 0.7302,
+      "median": 0.7431,
+      "p10": 0.682,
+      "p25": 0.7074,
+      "p75": 0.7661,
+      "p90": 0.7808
+    },
+    "fp_conf_stats": {
+      "count": 83,
+      "mean": 0.5927,
+      "median": 0.6428,
+      "p10": 0.3473,
+      "p25": 0.4699,
+      "p75": 0.7367,
+      "p90": 0.7666
+    },
+    "fn_count": 73,
+    "fp_reasons": {
+      "background_false_positive": 23,
+      "poor_localization_short_iou_0.10_0.50": 34,
+      "class_confusion_with_other_defect": 2,
+      "duplicate_on_matched_short": 24
+    },
+    "fp_class_confusion_breakdown": {
+      "open_circuit": 2
+    },
+    "fp_by_board": {
+      "light": 23,
+      "09": 10,
+      "10": 13,
+      "270": 21,
+      "90": 16
+    }
+  },
+  "test_short_error_analysis_diagnostic": {
+    "tp_conf_stats": {
+      "count": 862,
+      "mean": 0.7487,
+      "median": 0.7521,
+      "p10": 0.7201,
+      "p25": 0.736,
+      "p75": 0.7663,
+      "p90": 0.7814
+    },
+    "fp_conf_stats": {
+      "count": 1125,
+      "mean": 0.5604,
+      "median": 0.5891,
+      "p10": 0.3917,
+      "p25": 0.4653,
+      "p75": 0.66,
+      "p90": 0.6826
+    },
+    "fn_count": 42,
+    "fp_reasons": {
+      "poor_localization_short_iou_0.10_0.50": 37,
+      "background_false_positive": 1088
+    },
+    "fp_class_confusion_breakdown": {},
+    "fp_by_board": {
+      "light": 223,
+      "11": 6,
+      "12": 217,
+      "270": 341,
+      "90": 338
+    }
+  },
+  "frozen_val_calibrated_thresholds": {
+    "mouse_bite": 0.3,
+    "spur": 0.7,
+    "missing_hole": 0.6,
+    "short": 0.55,
+    "open_circuit": 0.25,
+    "spurious_copper": 0.35
+  },
+  "val_baseline": {
+    "macro_precision": 0.872995,
+    "macro_recall": 0.942501,
+    "macro_f1": 0.9008,
+    "per_class": {
+      "mouse_bite": {
+        "threshold": 0.25,
+        "tp": 545,
+        "fp": 70,
+        "fn": 51,
+        "precision": 0.886179,
+        "recall": 0.91443,
+        "f1": 0.900083
+      },
+      "spur": {
+        "threshold": 0.25,
+        "tp": 627,
+        "fp": 411,
+        "fn": 29,
+        "precision": 0.604046,
+        "recall": 0.955793,
+        "f1": 0.74026
+      },
+      "missing_hole": {
+        "threshold": 0.25,
+        "tp": 521,
+        "fp": 29,
+        "fn": 3,
+        "precision": 0.947273,
+        "recall": 0.994275,
+        "f1": 0.970205
+      },
+      "short": {
+        "threshold": 0.25,
+        "tp": 555,
+        "fp": 83,
+        "fn": 73,
+        "precision": 0.869906,
+        "recall": 0.883758,
+        "f1": 0.876777
+      },
+      "open_circuit": {
+        "threshold": 0.25,
+        "tp": 586,
+        "fp": 16,
+        "fn": 54,
+        "precision": 0.973422,
+        "recall": 0.915625,
+        "f1": 0.943639
+      },
+      "spurious_copper": {
+        "threshold": 0.25,
+        "tp": 670,
+        "fp": 30,
+        "fn": 6,
+        "precision": 0.957143,
+        "recall": 0.991124,
+        "f1": 0.973837
+      }
+    }
+  },
+  "val_calibrated": {
+    "macro_precision": 0.94059,
+    "macro_recall": 0.911202,
+    "macro_f1": 0.925199,
+    "per_class": {
+      "mouse_bite": {
+        "threshold": 0.3,
+        "tp": 541,
+        "fp": 17,
+        "fn": 55,
+        "precision": 0.969534,
+        "recall": 0.907718,
+        "f1": 0.937608
+      },
+      "spur": {
+        "threshold": 0.7,
+        "tp": 527,
+        "fp": 88,
+        "fn": 129,
+        "precision": 0.856911,
+        "recall": 0.803354,
+        "f1": 0.829268
+      },
+      "missing_hole": {
+        "threshold": 0.6,
+        "tp": 520,
+        "fp": 25,
+        "fn": 4,
+        "precision": 0.954128,
+        "recall": 0.992366,
+        "f1": 0.972872
+      },
+      "short": {
+        "threshold": 0.55,
+        "tp": 541,
+        "fp": 47,
+        "fn": 87,
+        "precision": 0.920068,
+        "recall": 0.861465,
+        "f1": 0.889803
+      },
+      "open_circuit": {
+        "threshold": 0.25,
+        "tp": 586,
+        "fp": 16,
+        "fn": 54,
+        "precision": 0.973422,
+        "recall": 0.915625,
+        "f1": 0.943639
+      },
+      "spurious_copper": {
+        "threshold": 0.35,
+        "tp": 667,
+        "fp": 21,
+        "fn": 9,
+        "precision": 0.969477,
+        "recall": 0.986686,
+        "f1": 0.978006
+      }
+    }
+  },
+  "test_baseline": {
+    "macro_precision": 0.811374,
+    "macro_recall": 0.967504,
+    "macro_f1": 0.870183,
+    "per_class": {
+      "mouse_bite": {
+        "threshold": 0.25,
+        "tp": 945,
+        "fp": 18,
+        "fn": 35,
+        "precision": 0.981308,
+        "recall": 0.964286,
+        "f1": 0.972723
+      },
+      "spur": {
+        "threshold": 0.25,
+        "tp": 909,
+        "fp": 243,
+        "fn": 35,
+        "precision": 0.789062,
+        "recall": 0.962924,
+        "f1": 0.867366
+      },
+      "missing_hole": {
+        "threshold": 0.25,
+        "tp": 975,
+        "fp": 56,
+        "fn": 37,
+        "precision": 0.945684,
+        "recall": 0.963439,
+        "f1": 0.954479
+      },
+      "short": {
+        "threshold": 0.25,
+        "tp": 862,
+        "fp": 1125,
+        "fn": 42,
+        "precision": 0.43382,
+        "recall": 0.95354,
+        "f1": 0.596333
+      },
+      "open_circuit": {
+        "threshold": 0.25,
+        "tp": 898,
+        "fp": 92,
+        "fn": 18,
+        "precision": 0.907071,
+        "recall": 0.980349,
+        "f1": 0.942288
+      },
+      "spurious_copper": {
+        "threshold": 0.25,
+        "tp": 804,
+        "fp": 187,
+        "fn": 16,
+        "precision": 0.811302,
+        "recall": 0.980488,
+        "f1": 0.887907
+      }
+    }
+  },
+  "test_calibrated": {
+    "macro_precision": 0.868117,
+    "macro_recall": 0.936211,
+    "macro_f1": 0.890098,
+    "per_class": {
+      "mouse_bite": {
+        "threshold": 0.3,
+        "tp": 941,
+        "fp": 15,
+        "fn": 39,
+        "precision": 0.98431,
+        "recall": 0.960204,
+        "f1": 0.972107
+      },
+      "spur": {
+        "threshold": 0.7,
+        "tp": 749,
+        "fp": 5,
+        "fn": 195,
+        "precision": 0.993369,
+        "recall": 0.793432,
+        "f1": 0.882214
+      },
+      "missing_hole": {
+        "threshold": 0.6,
+        "tp": 964,
+        "fp": 47,
+        "fn": 48,
+        "precision": 0.953511,
+        "recall": 0.952569,
+        "f1": 0.95304
+      },
+      "short": {
+        "threshold": 0.55,
+        "tp": 859,
+        "fp": 691,
+        "fn": 45,
+        "precision": 0.554194,
+        "recall": 0.950221,
+        "f1": 0.700081
+      },
+      "open_circuit": {
+        "threshold": 0.25,
+        "tp": 898,
+        "fp": 92,
+        "fn": 18,
+        "precision": 0.907071,
+        "recall": 0.980349,
+        "f1": 0.942288
+      },
+      "spurious_copper": {
+        "threshold": 0.35,
+        "tp": 804,
+        "fp": 181,
+        "fn": 16,
+        "precision": 0.816244,
+        "recall": 0.980488,
+        "f1": 0.890859
+      }
+    }
+  }
+}

@@ -113,7 +113,7 @@ def render_annotated_jpeg(image: Image.Image, detections: list[dict]) -> bytes:
     font_size = max(12, round(min(canvas.size) / 38))
     try:
         font = ImageFont.load_default(size=font_size)
-    except TypeError:                              # very old Pillow
+    except (TypeError, ImportError, OSError):       # old Pillow or missing/blocked FreeType (_imagingft)
         font = ImageFont.load_default()
 
     class_order: dict[str, int] = {}

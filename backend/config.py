@@ -37,16 +37,17 @@ WEAK_CONF_THRESHOLD = 0.10
 # Images whose shorter side is below this are too small to judge reliably.
 MIN_RELIABLE_SIDE = 320
 
-# Held-out test results supplied by the project owner (two PCB boards only).
+# Held-out test results from reproducible evaluation on the 2-board test split (boards 11 & 12).
+# Precision and recall are macro averages at conf=0.25, IoU=0.50; mAP values are from Ultralytics val().
 EVALUATION = {
-    "precision": 0.8000,
-"recall": 0.9683,
-"map50": 0.9404,
-"map50_95": 0.4244,
-    "test_set": "Held-out test set containing two PCB boards",
+    "precision": 0.8114,
+    "recall": 0.9675,
+    "map50": 0.9509,
+    "map50_95": 0.4300,
+    "test_set": "Held-out test set containing two PCB boards (boards 11 and 12)",
     "note": (
-        "These are experimental results on a very small held-out test set. "
-        "They are not a guarantee of real-world performance."
+        "These are experimental results on a very small held-out test set that was also "
+        "used for model comparison during development. They are not a guarantee of real-world performance."
     ),
 }
 

@@ -6,23 +6,23 @@
 export const MODEL_METRICS = [
   {
     label: 'Precision',
-    value: '87.56%',
-    hint: 'Macro average precision across the six defect classes',
+    value: '81.14%',
+    hint: 'Macro average precision across the six defect classes at conf >= 0.25',
   },
   {
     label: 'Recall',
-    value: '96.83%',
-    hint: 'Macro average recall across the six defect classes',
+    value: '96.75%',
+    hint: 'Macro average recall across the six defect classes at conf >= 0.25',
   },
   {
     label: 'mAP@50',
-    value: '94.04%',
-    hint: 'Mean average precision at IoU 0.50',
+    value: '95.09%',
+    hint: 'Mean average precision at IoU 0.50 (Ultralytics evaluation)',
   },
   {
     label: 'mAP@50–95',
-    value: '42.44%',
-    hint: 'Mean average precision across IoU thresholds 0.50 to 0.95',
+    value: '43.00%',
+    hint: 'Mean average precision across IoU thresholds 0.50 to 0.95 (Ultralytics evaluation)',
   },
 ]
 
@@ -51,7 +51,7 @@ export const TECH_STACK = [
   { name: 'Vite', role: 'Build tooling' },
   { name: 'Tailwind CSS 4', role: 'Styling' },
   { name: 'FastAPI', role: 'REST API' },
-  { name: 'Ultralytics YOLO11n', role: 'Detection model — Exp2 Best' },
+  { name: 'ONNX Runtime (YOLO11n)', role: 'Detection model — Exp2 Best' },
   { name: 'SQLite', role: 'Inspection history' },
   { name: 'Pillow', role: 'Image validation' },
   { name: 'ReportLab', role: 'PDF reports' },
