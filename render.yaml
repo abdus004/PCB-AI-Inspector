@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: pcb-ai-inspector-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: CORS_ORIGINS
+        value: https://pcb-ai-inspector.vercel.app
+      - key: PCB_MODEL_PATH
+        value: ../models/best.onnx
+      - key: PCB_ORT_THREADS
+        value: "1"
+      # For persistent SQLite + image storage on paid Render plans, attach a disk
+      # at /var/data and set PCB_STORAGE_DIR=/var/data/storage and PCB_DB_PATH=/var/data/inspections.db.
+      # On ephemeral free-tier instances, leave defaults (data resets on redeploy).

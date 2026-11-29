@@ -1,0 +1,140 @@
+{
+  "timestamp_utc": "2026-11-29T06:29:48+00:00",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.14.1+cpu",
+    "ultralytics": "8.4.191",
+    "device": "cpu"
+  },
+  "model": {
+    "path": "models\\best.pt",
+    "sha256": "c8338721a4bfd4b9fe2e8e97ef108704f007d6080d2bf81bf96323cc0274f517",
+    "size_bytes": 5503834
+  },
+  "dataset": {
+    "config": "configs\\pcb_final.yaml",
+    "split": "val",
+    "images_dir": "C:\\Users\\Dell\\Documents\\PCB-AI-Inspector\\datasets\\pcb-yolo-final\\images\\val",
+    "labels_dir": "C:\\Users\\Dell\\Documents\\PCB-AI-Inspector\\datasets\\pcb-yolo-final\\labels\\val",
+    "image_count": 1628,
+    "label_file_count": 1628,
+    "gt_instance_count": 3720
+  },
+  "configuration": {
+    "imgsz": 640,
+    "val_conf": 0.001,
+    "val_iou": 0.7,
+    "pred_iou": 0.7,
+    "op_conf": 0.25,
+    "op_iou": 0.5
+  },
+  "ultralytics_overall": {
+    "precision": 0.914791,
+    "recall": 0.928192,
+    "map50": 0.943228,
+    "map50_95": 0.481355
+  },
+  "operational_overall": {
+    "image_count": 1628,
+    "label_file_count": 1628,
+    "gt_instance_count": 3720,
+    "conf_threshold": 0.25,
+    "iou_threshold": 0.5,
+    "macro_precision": 0.872995,
+    "macro_recall": 0.942501,
+    "macro_f1": 0.9008
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "mouse_bite",
+      "support": 596,
+      "op_tp": 545,
+      "op_fp": 70,
+      "op_fn": 51,
+      "op_precision": 0.886179,
+      "op_recall": 0.91443,
+      "op_f1": 0.900083,
+      "ultralytics_precision": 0.983303,
+      "ultralytics_recall": 0.889275,
+      "ultralytics_ap50": 0.960719,
+      "ultralytics_ap50_95": 0.487262
+    },
+    {
+      "class_id": 1,
+      "class_name": "spur",
+      "support": 656,
+      "op_tp": 627,
+      "op_fp": 411,
+      "op_fn": 29,
+      "op_precision": 0.604046,
+      "op_recall": 0.955793,
+      "op_f1": 0.74026,
+      "ultralytics_precision": 0.708564,
+      "ultralytics_recall": 0.934451,
+      "ultralytics_ap50": 0.908458,
+      "ultralytics_ap50_95": 0.47697
+    },
+    {
+      "class_id": 2,
+      "class_name": "missing_hole",
+      "support": 524,
+      "op_tp": 521,
+      "op_fp": 29,
+      "op_fn": 3,
+      "op_precision": 0.947273,
+      "op_recall": 0.994275,
+      "op_f1": 0.970205,
+      "ultralytics_precision": 0.949858,
+      "ultralytics_recall": 0.994275,
+      "ultralytics_ap50": 0.983441,
+      "ultralytics_ap50_95": 0.451325
+    },
+    {
+      "class_id": 3,
+      "class_name": "short",
+      "support": 628,
+      "op_tp": 555,
+      "op_fp": 83,
+      "op_fn": 73,
+      "op_precision": 0.869906,
+      "op_recall": 0.883758,
+      "op_f1": 0.876777,
+      "ultralytics_precision": 0.893934,
+      "ultralytics_recall": 0.872611,
+      "ultralytics_ap50": 0.86638,
+      "ultralytics_ap50_95": 0.434818
+    },
+    {
+      "class_id": 4,
+      "class_name": "open_circuit",
+      "support": 640,
+      "op_tp": 586,
+      "op_fp": 16,
+      "op_fn": 54,
+      "op_precision": 0.973422,
+      "op_recall": 0.915625,
+      "op_f1": 0.943639,
+      "ultralytics_precision": 0.979673,
+      "ultralytics_recall": 0.903691,
+      "ultralytics_ap50": 0.956095,
+      "ultralytics_ap50_95": 0.501669
+    },
+    {
+      "class_id": 5,
+      "class_name": "spurious_copper",
+      "support": 676,
+      "op_tp": 670,
+      "op_fp": 30,
+      "op_fn": 6,
+      "op_precision": 0.957143,
+      "op_recall": 0.991124,
+      "op_f1": 0.973837,
+      "ultralytics_precision": 0.973412,
+      "ultralytics_recall": 0.974851,
+      "ultralytics_ap50": 0.984274,
+      "ultralytics_ap50_95": 0.536084
+    }
+  ]
+}

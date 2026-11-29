@@ -37,7 +37,7 @@ async def lifespan(app: FastAPI):
     for folder in (config.ORIGINALS_DIR, config.ANNOTATED_DIR, config.REPORTS_DIR, config.THUMBNAILS_DIR):
         folder.mkdir(parents=True, exist_ok=True)
     database.init_db()
-    model_service.load_model()      # fails fast with a clear message if best.pt is missing
+    model_service.load_model()      # fails fast with a clear message if best.onnx is missing
     yield
 
 
